@@ -36,8 +36,7 @@ Finishing my thesis and going back to fundamentals on purpose: SQL performance, 
 ### Recent activity
 
 <!--activity:start-->
-`2026-10-29` merged PR [#18]() in [JSMM-SW/Handover-Analysis-Plataform](https://github.com/JSMM-SW/Handover-Analysis-Plataform)  
-`2026-10-29` opened PR [#17]() in [JSMM-SW/Handover-Analysis-Plataform](https://github.com/JSMM-SW/Handover-Analysis-Plataform)  
+Nothing public in the last few weeks — probably heads-down on my thesis.
 <!--activity:end-->
 
 &nbsp;
