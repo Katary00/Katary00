@@ -36,7 +36,7 @@ Finishing my thesis and going back to fundamentals on purpose: SQL performance, 
 ### Recent activity
 
 <!--activity:start-->
-Nothing public in the last few weeks — probably heads-down on my thesis.
+`2026-12-01` pushed to [JSMM-SW/Handover-Analysis-Plataform](https://github.com/JSMM-SW/Handover-Analysis-Plataform)  
 <!--activity:end-->
 
 &nbsp;
